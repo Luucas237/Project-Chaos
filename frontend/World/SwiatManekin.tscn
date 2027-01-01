@@ -1,0 +1,242 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://frontend/World/swiat_manekin.gd" id="1_dlgxb"]
+[ext_resource type="PackedScene" path="res://frontend/Manekin/manekin.tscn" id="2_bom5y"]
+[ext_resource type="Script" path="res://frontend/Manekin/manekin.gd" id="3_vokpt"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7wp1k"]
+
+[sub_resource type="Sky" id="Sky_pwyu8"]
+sky_material = SubResource("ProceduralSkyMaterial_7wp1k")
+
+[sub_resource type="Environment" id="Environment_dupwn"]
+background_mode = 2
+background_color = Color(0.08235294, 0.101960786, 0.18039216, 1)
+sky = SubResource("Sky_pwyu8")
+ambient_light_source = 3
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jqst1"]
+albedo_color = Color(0.36078432, 0.41960785, 0.3529412, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_80b8h"]
+material = SubResource("StandardMaterial3D_jqst1")
+size = Vector3(30, 1, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ldxj5"]
+size = Vector3(30, 1, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3un1w"]
+albedo_color = Color(0.5529412, 0.6, 0.68235296, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_ddx6y"]
+material = SubResource("StandardMaterial3D_3un1w")
+size = Vector3(30, 3, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pegt1"]
+size = Vector3(30, 3, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bk3vr"]
+albedo_color = Color(0.5529412, 0.6, 0.68235296, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_d4dvm"]
+material = SubResource("StandardMaterial3D_bk3vr")
+size = Vector3(0.5, 3, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5h6wj"]
+size = Vector3(0.5, 3, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sgcw2"]
+albedo_color = Color(0.5529412, 0.6, 0.68235296, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_lh7gq"]
+material = SubResource("StandardMaterial3D_sgcw2")
+size = Vector3(0.5, 3, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a7jir"]
+size = Vector3(0.5, 3, 20)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cljfa"]
+albedo_color = Color(0.5529412, 0.6, 0.68235296, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_amlno"]
+material = SubResource("StandardMaterial3D_cljfa")
+size = Vector3(30, 3, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6dcvu"]
+size = Vector3(30, 3, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5fl6v"]
+albedo_color = Color(0.70980394, 0.39607844, 0.2901961, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_l2g78"]
+material = SubResource("StandardMaterial3D_5fl6v")
+size = Vector3(1.5, 0.8, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_32usy"]
+size = Vector3(1.5, 0.8, 6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_es2pp"]
+albedo_color = Color(0.70980394, 0.39607844, 0.2901961, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_nytlu"]
+material = SubResource("StandardMaterial3D_es2pp")
+size = Vector3(2, 1.6, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mqdii"]
+size = Vector3(2, 1.6, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48o0t"]
+albedo_color = Color(0.30980393, 0.4862745, 0.6745098, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_7inhc"]
+material = SubResource("StandardMaterial3D_48o0t")
+size = Vector3(5, 2.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8v42o"]
+size = Vector3(5, 2.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_toiji"]
+albedo_color = Color(0.30980393, 0.4862745, 0.6745098, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_end3f"]
+material = SubResource("StandardMaterial3D_toiji")
+size = Vector3(0.5, 2.5, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0dksp"]
+size = Vector3(0.5, 2.5, 5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2iyde"]
+albedo_color = Color(0.30980393, 0.4862745, 0.6745098, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_sfxay"]
+material = SubResource("StandardMaterial3D_2iyde")
+size = Vector3(0.5, 2.5, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u8ewb"]
+size = Vector3(0.5, 2.5, 4)
+
+[node name="SwiatManekin" type="Node3D" unique_id=1972641819]
+script = ExtResource("1_dlgxb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1907393862]
+environment = SubResource("Environment_dupwn")
+
+[node name="Slonce" type="DirectionalLight3D" parent="." unique_id=1100841695]
+transform = Transform3D(0.81915206, 0.43938506, -0.36868784, 0, 0.64278764, 0.76604444, 0.57357645, -0.62750685, 0.5265408, 0, 8, 0)
+shadow_enabled = true
+
+[node name="Podloga" type="StaticBody3D" parent="." unique_id=2137212110 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="Siatka" type="MeshInstance3D" parent="Podloga" unique_id=1252489468]
+mesh = SubResource("BoxMesh_80b8h")
+
+[node name="Kolizja" type="CollisionShape3D" parent="Podloga" unique_id=196583998]
+shape = SubResource("BoxShape3D_ldxj5")
+
+[node name="ScianaTyl" type="StaticBody3D" parent="." unique_id=455459407 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -9.75)
+
+[node name="Siatka" type="MeshInstance3D" parent="ScianaTyl" unique_id=1476606973]
+mesh = SubResource("BoxMesh_ddx6y")
+
+[node name="Kolizja" type="CollisionShape3D" parent="ScianaTyl" unique_id=1498369390]
+shape = SubResource("BoxShape3D_pegt1")
+
+[node name="ScianaLewa" type="StaticBody3D" parent="." unique_id=1580917289 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.75, 1.5, 0)
+
+[node name="Siatka" type="MeshInstance3D" parent="ScianaLewa" unique_id=1145476854]
+mesh = SubResource("BoxMesh_d4dvm")
+
+[node name="Kolizja" type="CollisionShape3D" parent="ScianaLewa" unique_id=560537391]
+shape = SubResource("BoxShape3D_5h6wj")
+
+[node name="ScianaPrawa" type="StaticBody3D" parent="." unique_id=1684399050 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.75, 1.5, 0)
+
+[node name="Siatka" type="MeshInstance3D" parent="ScianaPrawa" unique_id=1028846939]
+mesh = SubResource("BoxMesh_lh7gq")
+
+[node name="Kolizja" type="CollisionShape3D" parent="ScianaPrawa" unique_id=1977514097]
+shape = SubResource("BoxShape3D_a7jir")
+
+[node name="ScianaPrzod" type="StaticBody3D" parent="." unique_id=2139878644 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 9.75)
+
+[node name="Siatka" type="MeshInstance3D" parent="ScianaPrzod" unique_id=2036154068]
+mesh = SubResource("BoxMesh_amlno")
+
+[node name="Kolizja" type="CollisionShape3D" parent="ScianaPrzod" unique_id=208214813]
+shape = SubResource("BoxShape3D_6dcvu")
+
+[node name="Prog" type="StaticBody3D" parent="." unique_id=1816545931 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.4, 0)
+
+[node name="Siatka" type="MeshInstance3D" parent="Prog" unique_id=96051047]
+mesh = SubResource("BoxMesh_l2g78")
+
+[node name="Kolizja" type="CollisionShape3D" parent="Prog" unique_id=2138555208]
+shape = SubResource("BoxShape3D_32usy")
+
+[node name="Stopien" type="StaticBody3D" parent="." unique_id=976525223 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.8, 0)
+
+[node name="Siatka" type="MeshInstance3D" parent="Stopien" unique_id=1639425922]
+mesh = SubResource("BoxMesh_nytlu")
+
+[node name="Kolizja" type="CollisionShape3D" parent="Stopien" unique_id=41528807]
+shape = SubResource("BoxShape3D_mqdii")
+
+[node name="SciankaA" type="StaticBody3D" parent="." unique_id=537903320 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.25, -3)
+
+[node name="Siatka" type="MeshInstance3D" parent="SciankaA" unique_id=431530569]
+mesh = SubResource("BoxMesh_7inhc")
+
+[node name="Kolizja" type="CollisionShape3D" parent="SciankaA" unique_id=693278122]
+shape = SubResource("BoxShape3D_8v42o")
+
+[node name="SciankaB" type="StaticBody3D" parent="." unique_id=1966921159 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.25, 3)
+
+[node name="Siatka" type="MeshInstance3D" parent="SciankaB" unique_id=490190821]
+mesh = SubResource("BoxMesh_end3f")
+
+[node name="Kolizja" type="CollisionShape3D" parent="SciankaB" unique_id=1198893058]
+shape = SubResource("BoxShape3D_0dksp")
+
+[node name="SciankaC" type="StaticBody3D" parent="." unique_id=1540974356 groups=["sciany"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.25, -6)
+
+[node name="Siatka" type="MeshInstance3D" parent="SciankaC" unique_id=1424628216]
+mesh = SubResource("BoxMesh_sfxay")
+
+[node name="Kolizja" type="CollisionShape3D" parent="SciankaC" unique_id=1420112280]
+shape = SubResource("BoxShape3D_u8ewb")
+
+[node name="Manekin" type="CharacterBody3D" parent="." unique_id=1638102292 instance=ExtResource("2_bom5y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+script = ExtResource("3_vokpt")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=801550839]
+
+[node name="Napis" type="Label" parent="HUD" unique_id=1310943655]
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 20.0
+offset_bottom = 16.0
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6

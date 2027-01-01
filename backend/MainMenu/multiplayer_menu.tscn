@@ -1,0 +1,102 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://backend/MainMenu/multiplayer_menu.gd" id="1"]
+[ext_resource type="Script" path="res://backend/MainMenu/tlo_menu.gd" id="2"]
+
+[node name="MultiplayerMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Tlo" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Przyciemnienie" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.05, 0.035, 0.1, 0.72)
+
+[node name="Srodek" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Kolumna" type="VBoxContainer" parent="Srodek"]
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Tytul" type="Label" parent="Srodek/Kolumna"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Multiplayer LAN"
+horizontal_alignment = 1
+
+[node name="WierszNick" type="HBoxContainer" parent="Srodek/Kolumna"]
+layout_mode = 2
+
+[node name="Opis" type="Label" parent="Srodek/Kolumna/WierszNick"]
+layout_mode = 2
+text = "Twój nick"
+
+[node name="Nick" type="LineEdit" parent="Srodek/Kolumna/WierszNick"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Wpisz nick"
+max_length = 16
+
+[node name="Hostuj" type="Button" parent="Srodek/Kolumna"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Załóż grę"
+
+[node name="Naglowek" type="Label" parent="Srodek/Kolumna"]
+layout_mode = 2
+text = "Gry w twojej sieci"
+
+[node name="Lista" type="VBoxContainer" parent="Srodek/Kolumna"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+
+[node name="Wiersz" type="HBoxContainer" parent="Srodek/Kolumna"]
+layout_mode = 2
+
+[node name="IP" type="LineEdit" parent="Srodek/Kolumna/Wiersz"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "IP hosta, np. 192.168.1.20"
+
+[node name="Dolacz" type="Button" parent="Srodek/Kolumna/Wiersz"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Dołącz"
+
+[node name="Status" type="Label" parent="Srodek/Kolumna"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Wroc" type="Button" parent="Srodek/Kolumna"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Wróć"

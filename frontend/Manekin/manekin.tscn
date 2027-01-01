@@ -1,0 +1,291 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://frontend/Manekin/manekin.gd" id="1_ih1px"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gsdw8"]
+radius = 0.3
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ysdd"]
+albedo_color = Color(0.8509804, 0.65882355, 0.42352942, 1)
+roughness = 0.6
+
+[sub_resource type="SphereMesh" id="SphereMesh_6ldrn"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.16
+height = 0.32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_myvvu"]
+albedo_color = Color(0.41960785, 0.26666668, 0.14901961, 1)
+roughness = 0.5
+
+[sub_resource type="SphereMesh" id="SphereMesh_82dpm"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="SphereMesh" id="SphereMesh_qq7mb"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.2
+height = 0.4
+
+[sub_resource type="SphereMesh" id="SphereMesh_ddw03"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.055
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_geown"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.12
+height = 0.24
+
+[sub_resource type="SphereMesh" id="SphereMesh_25kgt"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.025
+height = 0.05
+
+[sub_resource type="SphereMesh" id="SphereMesh_qbpdy"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.07
+height = 0.14
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_lnvmx"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.05
+height = 0.27
+
+[sub_resource type="SphereMesh" id="SphereMesh_pkfv2"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.048
+height = 0.096
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_30pwc"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.042
+height = 0.25
+
+[sub_resource type="SphereMesh" id="SphereMesh_57jt2"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.055
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_e8k6p"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.08
+height = 0.16
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_sjubg"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="SphereMesh" id="SphereMesh_m5tsr"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.06
+height = 0.12
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_l7lgr"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.052
+height = 0.36
+
+[sub_resource type="SphereMesh" id="SphereMesh_eoxrl"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.09
+height = 0.18
+
+[sub_resource type="SphereMesh" id="SphereMesh_kvhde"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.07
+height = 0.14
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_38r3g"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.05
+height = 0.27
+
+[sub_resource type="SphereMesh" id="SphereMesh_t5ri2"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.048
+height = 0.096
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_0d480"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.042
+height = 0.25
+
+[sub_resource type="SphereMesh" id="SphereMesh_sidkq"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.055
+height = 0.11
+
+[sub_resource type="SphereMesh" id="SphereMesh_biux5"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.08
+height = 0.16
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qr2jv"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.07
+height = 0.38
+
+[sub_resource type="SphereMesh" id="SphereMesh_wlhm3"]
+material = SubResource("StandardMaterial3D_myvvu")
+radius = 0.06
+height = 0.12
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_g7k03"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.052
+height = 0.36
+
+[sub_resource type="SphereMesh" id="SphereMesh_4p4n5"]
+material = SubResource("StandardMaterial3D_6ysdd")
+radius = 0.09
+height = 0.18
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3xnw5"]
+radius = 0.2
+
+[node name="Manekin" type="CharacterBody3D" unique_id=1638102292]
+script = ExtResource("1_ih1px")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2056629769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_gsdw8")
+
+[node name="Wizual" type="Node3D" parent="." unique_id=318016891]
+
+[node name="Miednica" type="MeshInstance3D" parent="Wizual" unique_id=361884948]
+transform = Transform3D(1.05, 0, 0, 0, 0.75, 0, 0, 0, 0.8, 0, 0.95, 0)
+mesh = SubResource("SphereMesh_6ldrn")
+
+[node name="Talia" type="MeshInstance3D" parent="Wizual" unique_id=50175111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, 0)
+mesh = SubResource("SphereMesh_82dpm")
+
+[node name="Klatka" type="MeshInstance3D" parent="Wizual" unique_id=2108974235]
+transform = Transform3D(1, 0, 0, 0, 1.05, 0, 0, 0, 0.7, 0, 1.3, 0)
+mesh = SubResource("SphereMesh_qq7mb")
+
+[node name="Szyja" type="MeshInstance3D" parent="Wizual" unique_id=281633291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.53, 0)
+mesh = SubResource("SphereMesh_ddw03")
+
+[node name="Glowa" type="MeshInstance3D" parent="Wizual" unique_id=1623564817]
+transform = Transform3D(0.88, 0, 0, 0, 1.12, 0, 0, 0, 0.95, 0, 1.68, 0)
+mesh = SubResource("SphereMesh_geown")
+
+[node name="Nos" type="MeshInstance3D" parent="Wizual" unique_id=23337497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.67, -0.12)
+mesh = SubResource("SphereMesh_25kgt")
+
+[node name="RekaL" type="Node3D" parent="Wizual" unique_id=2092972145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 1.42, 0)
+
+[node name="Bark" type="MeshInstance3D" parent="Wizual/RekaL" unique_id=1275507484]
+mesh = SubResource("SphereMesh_qbpdy")
+
+[node name="Ramie" type="MeshInstance3D" parent="Wizual/RekaL" unique_id=437930011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+mesh = SubResource("CapsuleMesh_lnvmx")
+
+[node name="Lokiec" type="Node3D" parent="Wizual/RekaL" unique_id=226998774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+
+[node name="Staw" type="MeshInstance3D" parent="Wizual/RekaL/Lokiec" unique_id=1048929130]
+mesh = SubResource("SphereMesh_pkfv2")
+
+[node name="Przedramie" type="MeshInstance3D" parent="Wizual/RekaL/Lokiec" unique_id=3535312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0)
+mesh = SubResource("CapsuleMesh_30pwc")
+
+[node name="Dlon" type="MeshInstance3D" parent="Wizual/RekaL/Lokiec" unique_id=1670638098]
+transform = Transform3D(0.7, 0, 0, 0, 1.2, 0, 0, 0, 0.9, 0, -0.31, 0)
+mesh = SubResource("SphereMesh_57jt2")
+
+[node name="NogaL" type="Node3D" parent="Wizual" unique_id=1077938792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.9, 0)
+
+[node name="Biodro" type="MeshInstance3D" parent="Wizual/NogaL" unique_id=1443951859]
+mesh = SubResource("SphereMesh_e8k6p")
+
+[node name="Udo" type="MeshInstance3D" parent="Wizual/NogaL" unique_id=1176531671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.21, 0)
+mesh = SubResource("CapsuleMesh_sjubg")
+
+[node name="Kolano" type="Node3D" parent="Wizual/NogaL" unique_id=1988491477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42, 0)
+
+[node name="Staw" type="MeshInstance3D" parent="Wizual/NogaL/Kolano" unique_id=1773649914]
+mesh = SubResource("SphereMesh_m5tsr")
+
+[node name="Lydka" type="MeshInstance3D" parent="Wizual/NogaL/Kolano" unique_id=1414214672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+mesh = SubResource("CapsuleMesh_l7lgr")
+
+[node name="Stopa" type="MeshInstance3D" parent="Wizual/NogaL/Kolano" unique_id=409407429]
+transform = Transform3D(0.7, 0, 0, 0, 0.5, 0, 0, 0, 1.4, 0, -0.435, -0.05)
+mesh = SubResource("SphereMesh_eoxrl")
+
+[node name="RekaP" type="Node3D" parent="Wizual" unique_id=1577959954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 1.42, 0)
+
+[node name="Bark" type="MeshInstance3D" parent="Wizual/RekaP" unique_id=2015113953]
+mesh = SubResource("SphereMesh_kvhde")
+
+[node name="Ramie" type="MeshInstance3D" parent="Wizual/RekaP" unique_id=647971666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+mesh = SubResource("CapsuleMesh_38r3g")
+
+[node name="Lokiec" type="Node3D" parent="Wizual/RekaP" unique_id=929970540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+
+[node name="Staw" type="MeshInstance3D" parent="Wizual/RekaP/Lokiec" unique_id=781348263]
+mesh = SubResource("SphereMesh_t5ri2")
+
+[node name="Przedramie" type="MeshInstance3D" parent="Wizual/RekaP/Lokiec" unique_id=2134021011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0)
+mesh = SubResource("CapsuleMesh_0d480")
+
+[node name="Dlon" type="MeshInstance3D" parent="Wizual/RekaP/Lokiec" unique_id=38205329]
+transform = Transform3D(0.7, 0, 0, 0, 1.2, 0, 0, 0, 0.9, 0, -0.31, 0)
+mesh = SubResource("SphereMesh_sidkq")
+
+[node name="NogaP" type="Node3D" parent="Wizual" unique_id=1655523541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.9, 0)
+
+[node name="Biodro" type="MeshInstance3D" parent="Wizual/NogaP" unique_id=345799296]
+mesh = SubResource("SphereMesh_biux5")
+
+[node name="Udo" type="MeshInstance3D" parent="Wizual/NogaP" unique_id=1634356832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.21, 0)
+mesh = SubResource("CapsuleMesh_qr2jv")
+
+[node name="Kolano" type="Node3D" parent="Wizual/NogaP" unique_id=1744849446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42, 0)
+
+[node name="Staw" type="MeshInstance3D" parent="Wizual/NogaP/Kolano" unique_id=572126708]
+mesh = SubResource("SphereMesh_wlhm3")
+
+[node name="Lydka" type="MeshInstance3D" parent="Wizual/NogaP/Kolano" unique_id=596431579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+mesh = SubResource("CapsuleMesh_g7k03")
+
+[node name="Stopa" type="MeshInstance3D" parent="Wizual/NogaP/Kolano" unique_id=1337192830]
+transform = Transform3D(0.7, 0, 0, 0, 0.5, 0, 0, 0, 1.4, 0, -0.435, -0.05)
+mesh = SubResource("SphereMesh_4p4n5")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=883472333]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 1.5, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=338125092]
+shape = SubResource("SphereShape3D_3xnw5")
+spring_length = 5.0
+margin = 0.2
+
+[node name="Kamera" type="Camera3D" parent="." unique_id=1294198684]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 3.2, 4.7)
+top_level = true
+current = true
+fov = 70.0
